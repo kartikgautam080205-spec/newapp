@@ -1,6 +1,6 @@
 import { Search, Sun } from "lucide-react";
-import Link from "next/link";
-import { FaInfoCircle } from "react-icons/fa";
+import Link from "next/link"; 
+import { FaInfoCircle } from "react-icons/fa";  
 import { FaFacebook, FaInfo, FaInstagram, FaXTwitter } from "react-icons/fa6";
 
 export default function Footer() {
@@ -77,7 +77,7 @@ export default function Footer() {
                 <div className="mt-4">
                     <ul className="font-sans text-[#4a5355] mt-7">
                         <li className="w-50 text-base/7 mb-6">2570 Quadra Street Victoria Road, New York, Canada</li>
-                        <li className=" mb-6">+88 457 845 695</li>
+                        <li className=" mb-6">+88 457 845 695 454</li>
                         <li className=" mb-6">
                             <Link href="/" className="text-[#525fe1] hover:text-red-400">Contact Whatsapp</Link>
                             </li>
