@@ -77,16 +77,16 @@ export default function Footer() {
                 <div className="mt-4">
                     <ul className="font-sans text-[#4a5355] mt-7">
                         <li className="w-50 text-base/7 mb-6">2570 Quadra Street Victoria Road, New York, Canada</li>
-                        <li className=" mb-6">+88 457 845 695 454</li>
+                        <li className=" mb-6">+88 457 845 695 4</li>
                         <li className=" mb-6">
                             <Link href="/" className="text-[#525fe1] hover:text-red-400">Contact Whatsapp</Link>
                             </li>
                         <li className=" mb-6">example@yourmail.com</li>
                        </ul>
                 </div>
-            </div>
+            </div>  
             <div className="ml-8">
-            <div className="text-black font-bold font-Jost text-[20px]">Download App</div>
+            <div className="text-grey font-bold font-Jost text-[20px]">Download App</div>
             <div className="w-40 mt-6 text-[#4a5355] text-[16px] leading-[30px] font-sans">
                    Download our app from app store and goole play store.
                 </div>
