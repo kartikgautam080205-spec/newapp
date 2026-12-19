@@ -88,7 +88,7 @@ export default function Footer() {
             <div className="ml-8">
             <div className="text-grey font-bold font-Jost text-[20px]">Download App</div>
             <div className="w-40 mt-6 text-[#4a5355] text-[16px] leading-[30px] font-sans">
-                   Download our app from app store and goole play store.
+                   Download our app from app play store and goole play store.
                 </div>
                 
            </div>

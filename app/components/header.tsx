@@ -27,7 +27,7 @@ const Navbar = () =>{
     </ul>
     </div>
     <div className="flex gap-4">
-      <button className="text-black">Sign in</button>
+      <button className="text-black">Sign up</button>
       <button className="text-white bg-[#525fe1] py-3 px-4 ">Sign up</button>
     </div>
    </nav>
